@@ -1,0 +1,355 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "SuisseIntlMedium",sans-serif;
+}
+
+@font-face {
+  font-family: "SuisseIntlMedium";
+  src: url("suisseintl-medium.ttf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "SuisseIntlbold";
+  src: url("suisseintl-bold.ttf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "SuisseIntllight";
+  src: url("suisseintl-light.ttf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+*::selection{
+    background-color: black;
+    color: #fff;
+} 
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    background-color: #fff;
+}
+#home{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fff;
+}
+#nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+    
+}
+#nav #left-nav img{
+    width: 100px;
+}
+#right-nav{
+    display: flex;
+   align-items: center;
+   gap: 40px;
+}
+#right-nav a{
+    text-decoration: none;
+    font-size: 1.1vw;
+    font-weight: 400;
+    letter-spacing: -1px;
+    color: black;
+     font-family: "SuisseIntllight",sans-serif;
+}
+#right-nav i{
+    margin-top: 3px;
+    font-size: 20px;
+}
+#home_hero{
+    width: 100%;
+    padding: 15vw 15vw;
+}
+#home_hero h1{
+   font-weight: 500;
+    letter-spacing: -.1vw;
+    font-size: 1.34vw;
+}
+.headings{
+    display: flex;
+    gap: 20px;
+}
+#home_hero .headings h1{
+    color: transparent;
+    -webkit-text-stroke: 0.0000000000000000000000001px #646060;
+    font-size: 7vw;
+    font-weight: 900;
+    letter-spacing: -6px;
+    line-height: 1;
+}
+#home_hero .headings h1:hover{
+    color: #040404;
+}
+
+#homelast p{
+    font-size:1.6vw;
+    font-weight:400vw;
+    letter-spacing:-0.04vw;
+}
+#homelast p::selection{
+    background-color: black;
+    color: #fff;
+}
+#homelast{
+    padding: 5vw 15vw;
+    width: 80%;
+}
+#feature{
+    padding: 10vw 15vw;
+}
+#fheading h1{
+    font-size: 4vw;
+    line-height: 1;
+    font-weight: 400;
+}
+#fheading h1:nth-child(2){
+    color: transparent;
+    -webkit-text-stroke:1px #040404;
+}
+#feature #fimages{
+   
+    height: 100vh;
+    width: 100%;
+    margin-top: 5vw;
+    display: flex;
+    justify-content: space-between;
+}
+#fimages #fleft{
+    overflow: hidden;
+    width: 45%;
+    height: inherit;
+}
+#fimages #fright{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 45%;
+    height: inherit;
+}
+#fright .images{
+    width: 90%;
+    height: 90%;
+     position: relative;
+  overflow: hidden;
+}
+#fleft .fleftelem{
+    width: 100%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.fleftelem h1{
+    font-size: 2.5vw;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 1;
+    margin: 1.5vw 0;
+}
+
+.fleftelem h4{
+    opacity: .5;
+}
+.fleftelem h3{
+    font-size: 1.3vw;
+    font-weight: 400;
+}
+
+.btndiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btndiv button{
+    padding: 1.3vw 2.4vw;
+    border-radius: 100px;
+    border: 2px solid rgb(179, 172, 172);
+    font-size: 1vw;
+    background-color: #fff;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+#dev{
+    width: 100%;
+    padding: 5vw 15vw;
+}
+#dev h1{
+    font-size: 3.5vw;
+    font-weight: 400;
+    width: 60%;
+    line-height: 1;
+}
+#dev p{
+    font-size: 1.5vw;
+    margin-top: 3vw;
+    letter-spacing: -.5px;
+}
+#slides{
+    display: flex;
+    padding: 3vw 10vw;
+    justify-content: space-between;
+}
+.slide{
+    width: 30%;
+    
+}
+.slide .img{
+    width: 100%;
+    height: 270px;
+    border-radius: 10px;
+    background-color: yellow;
+}
+.slide .img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slide .tag{
+    width: fit-content;
+    padding: 10px 22px;
+    background-color: #f7f7f7;
+    padding: 10px 20px;
+    border-radius: 100px;
+    margin: 20px 0;
+}
+.slide h3{
+    font-size: 1.4vw;
+    font-weight: 400;
+    letter-spacing: -.5px;
+}
+
+#services{
+    width: 100%;
+    padding: 6vw 15vw;
+}
+#services h1{
+    font-size: 5vw;
+    font-weight: 500;
+}
+
+.items{
+    display: flex;
+    gap: 90px;
+    height: 100%;
+    width: 100%;
+    margin-top: 8vw;
+}
+.items .column1,.column2{
+    display: flex;
+    flex-direction: column;
+   
+    width: 45%;
+    
+}
+.column2{
+    margin-top: 5.5vw;
+     gap: 40px;
+}
+.items .column1{
+     gap: 120px;
+}
+
+.column1 .item1 h4{
+    font-size: 1.5vw;
+    font-weight: 200;
+    letter-spacing: 0.8px;
+}
+.item .video{
+    width: 100%;
+    height: 450px;
+    
+}
+.item .video video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.items h4{
+    font-size: 1.5vw;
+    font-weight: 200;
+    letter-spacing: 0.8px;
+}
+.items h2{
+    font-family: "SuisseIntlregular",sans-serif;
+    font-size: 2.5vw;
+    font-weight: 100;
+    letter-spacing: 0.8px;
+}
+
+.item h2{
+    margin: 20px 0;
+}
+
+.column1 .item2 .video{
+    height: 550px;
+}
+.footer {
+  background: #111;
+  margin-top: 30px;
+  color: #eee;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* stack sections vertically */
+  gap: 30px;              /* space between sections */
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.footer-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.footer-section p,
+.footer-section a,
+.footer-section li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #fff;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section li {
+  margin-bottom: 6px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+}
